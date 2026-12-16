@@ -1,0 +1,7 @@
+chromium
+x11vnc
+xvfb
+fluxbox
+novnc
+websockify
+wget
